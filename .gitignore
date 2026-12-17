@@ -1,3 +1,6 @@
 .unslop-anything/
+.vercel/
 .DS_Store
 Thumbs.db
+
+.vercel
